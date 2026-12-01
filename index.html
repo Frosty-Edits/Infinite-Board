@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -21,13 +22,24 @@
         <div class="divider"></div>
 
         <div class="tool-group" id="style-panel">
-            <label>Stroke <input type="color" id="strokeColor" value="#1e1e1e"></label>
+            <label>
+                Stroke
+                <input type="color" id="strokeColor" value="#1e1e1e">
+            </label>
+
+            <label>
+                Fill
+                <input type="color" id="fillColor" value="#ffffff">
+            </label>
+
             <button id="toggleFill">Hollow</button>
+
             <select id="strokeStyle">
                 <option value="solid">Solid</option>
                 <option value="dashed">Dashed</option>
                 <option value="dotted">Dotted</option>
             </select>
+
             <input type="range" id="strokeWidth" min="1" max="20" value="2">
             <input type="range" id="opacity" min="0.1" max="1" step="0.1" value="1">
         </div>
@@ -40,10 +52,18 @@
                 <option value="dark-grid">Dark Grid</option>
                 <option value="plain">Plain</option>
             </select>
+
             <button id="undoBtn">Undo</button>
             <button id="exportJSON">Export JSON</button>
             <button id="importBtn">Import</button>
-            <input type="file" id="fileInput" style="display:none" accept=".json">
+
+            <input
+                type="file"
+                id="fileInput"
+                style="display:none"
+                accept=".json"
+            >
+
             <button id="exportSVG" class="success">Save SVG</button>
         </div>
     </div>
